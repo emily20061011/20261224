@@ -1,0 +1,27 @@
+<!-- 宣告文件類型為 HTML5 -->
+<!DOCTYPE html>
+<!-- 設定網頁語言為繁體中文 -->
+<html lang="zh-TW">
+<head>
+  <!-- 設定字元編碼為 UTF-8 以支援中文 -->
+  <meta charset="UTF-8">
+  <!-- 設定網頁標題 -->
+  <title>傍晚的3D遊樂園</title>
+  <!-- 引入 p5.js 函式庫 -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+  <!-- 引入 Three.js 核心函式庫 -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <!-- 設定簡單的 CSS 樣式消除邊距與捲軸 -->
+  <style>
+    body { margin: 0; overflow: hidden; background-color: #1a1a2e; }
+    canvas { display: block; position: absolute; top: 0; left: 0; }
+  </style>
+</head>
+<body>
+  <!-- 先引入建立 3D 場景的 scene.js -->
+  <script src="scene.js"></script>
+  <!-- 再引入控制互動與動畫迴圈的 sketch.js -->
+  <script src="sketch.js"></script>
+  <script src="ui-patch.js"></script>
+</body>
+</html>
